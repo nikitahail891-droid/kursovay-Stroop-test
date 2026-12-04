@@ -1,0 +1,151 @@
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.screen {
+  width: 100%;
+  max-width: 680px;
+  background: #2a3142;
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 32px;
+}
+
+.hint {
+  color: #aab3c5;
+  margin: 0 0 24px;
+}
+
+.difficulty {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #3b4559;
+  color: #fff;
+}
+
+.button:hover {
+  filter: brightness(1.12);
+}
+
+.diff-button {
+  background: #3f7fca;
+}
+
+.start-button {
+  background: #43a047;
+  margin-top: 24px;
+}
+
+.custom {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.custom h3 {
+  margin: 0;
+}
+
+.custom label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.custom input {
+  width: 72px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #3b4559;
+  background: #1f2430;
+  color: #fff;
+}
+
+.game-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  color: #aab3c5;
+  font-size: 15px;
+}
+
+.stimulus {
+  font-size: 72px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 24px 0 40px;
+}
+
+.color-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.color-button {
+  min-width: 100px;
+  padding: 16px 12px;
+  font-size: 14px;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+}
+
+.report {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.report-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #232a3a;
+  border-radius: 8px;
+}
+
+.histogram {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+  height: 140px;
+  margin: 16px 0 24px;
+}
+
+.histogram-bar {
+  width: 40px;
+  background: #3f7fca;
+  border-radius: 4px 4px 0 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  color: #fff;
+  font-size: 12px;
+  padding-top: 4px;
+}
